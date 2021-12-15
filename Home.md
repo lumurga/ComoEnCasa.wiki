@@ -1,6 +1,5 @@
 # Bienvenidos / _Welcome_ :house_with_garden:
 
-![logoFull](uploads/5745322d04cb33173a744631b8444ccc/logoFull.png)
 
 ## Secciones / _Sections_
 
