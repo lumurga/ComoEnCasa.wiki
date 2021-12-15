@@ -1,5 +1,6 @@
 # Bienvenidos / _Welcome_ :house_with_garden:
 
+![logoFull](https://github.com/lumurga/ComoEnCasa/blob/master/logoFull.png)
 
 ## Secciones / _Sections_
 
